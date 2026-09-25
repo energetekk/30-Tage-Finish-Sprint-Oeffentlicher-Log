@@ -62,7 +62,7 @@ See what the first 4 days look like — with an invented example project — bef
 
 ## Take part
 
-**Founder Price** · Every sprint starts with a free 30-minute call — there is no application form
+**Founder Price** · A sprint usually starts with a free 30-minute call, or the fit is settled in writing — there is no application form
 
 | Module | Duration | Who it's for |
 |--------|----------|--------------|
