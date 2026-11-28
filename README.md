@@ -12,7 +12,7 @@ The product: [mvpbuilder.io](https://mvpbuilder.io)
 
 ## What this is
 
-MVP Builder is a guided sprint over 13, 21 or 30 days for developers with full-time jobs who keep almost finishing: every evening a prompt for the next day, generated from your project context — and at each milestone a human reads what you shipped before you continue.
+MVP Builder is a guided sprint over 13, 21 or 30 days for developers with full-time jobs who keep almost finishing: every evening a prompt for the next day, generated from your project context — and at each milestone a human checks what you shipped before you continue.
 
 Not a course. Not a template generator. A daily prompt system with milestone gates — and a human who reads your proof at each one.
 
